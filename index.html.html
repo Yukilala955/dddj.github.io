@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>疆影租赁工作室 - 大疆Pocket3本地租赁</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B8B',
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+        }
+    </style>
+</head>
+<body class="bg-pink-50 font-sans">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-primary">疆影租赁工作室</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="#contact" class="text-gray-600 hover:text-primary">联系我们</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section class="bg-gradient-to-r from-primary/90 to-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="text-white">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                        记录生活<br>每一刻精彩瞬间
+                    </h1>
+                    <p class="text-xl mb-6 opacity-90">
+                        大疆 Pocket 3 专业级影像，触手可及<br>
+                        本地自提/配送，让创作零负担
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <div class="flex items-center gap-2">
+                            <i class="fa fa-check-circle"></i>
+                            <span>本地自提</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa fa-check-circle"></i>
+                            <span>芝麻信用免押</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa fa-check-circle"></i>
+                            <span>全天服务</span>
+                        </div>
+                    </div>
+                    <a href="#pricing" class="bg-white text-primary px-8 py-3 rounded-lg font-medium hover:bg-pink-50 transition">
+                        立即预约
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <img src="https://picsum.photos/id/250/600/400" alt="大疆Pocket3" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 优势数据 -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">5000+</div>
+                    <div class="text-gray-600">满意客户</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">99%</div>
+                    <div class="text-gray-600">好评率</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">24h</div>
+                    <div class="text-gray-600">本地响应</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-primary mb-2">100%</div>
+                    <div class="text-gray-600">正品保证</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section class="py-16 bg-pink-50" id="products">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">专业设备，品质保证</h2>
+                <p class="text-gray-600">100% 官方正品，每台设备都经过严格检测和清洁消毒</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 标准版 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition">
+                    <img src="https://picsum.photos/id/261/400/300" alt="大疆Pocket3标准版" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">大疆 Pocket 3 标准版</h3>
+                        <p class="text-gray-600 text-sm mb-4">4K/120fps 视频录制，2英寸旋转屏幕，三轴机械增稳</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">4K/120fps</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">2"旋转屏</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">三轴增稳</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 全能套装 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition">
+                    <img src="https://picsum.photos/id/96/400/300" alt="全能套装" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">全能套装 Creator Combo</h3>
+                        <p class="text-gray-600 text-sm mb-4">含麦克风发射器、迷你三脚架、续航手柄等全套配件</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">麦克风</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">三脚架</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">续航手柄</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 创作套件 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition">
+                    <img src="https://picsum.photos/id/160/400/300" alt="创作套件" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">创作套件</h3>
+                        <p class="text-gray-600 text-sm mb-4">专业配件，扩展你的创作可能，支持更多专业拍摄场景</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">广角镜头</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">续航模块</span>
+                            <span class="px-2 py-1 bg-pink-100 rounded text-sm">保护壳</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 我们的优势 -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">为什么选择我们</h2>
+                <p class="text-gray-600">专注本地大疆Pocket 3租赁，为您提供最优质的服务体验</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-certificate text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">正品保证</h3>
+                    <p class="text-gray-600 text-sm">100%官方正品，每台设备都经过严格检测，品质有保障</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-credit-card text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">芝麻免押</h3>
+                    <p class="text-gray-600 text-sm">芝麻信用分650分以上，即可享受免押金租赁服务</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-clock-o text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">灵活租期</h3>
+                    <p class="text-gray-600 text-sm">按天计算，随租随还，3天起租，满足不同需求</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-truck text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">本地配送</h3>
+                    <p class="text-gray-600 text-sm">本地同城配送/自提，下单后最快2小时内送达</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-headphones text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">贴心服务</h3>
+                    <p class="text-gray-600 text-sm">免费使用教学，7x24小时在线客服，全程技术支持</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-check-square-o text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">无忧归还</h3>
+                    <p class="text-gray-600 text-sm">到期本地归还即可，简单方便，无需繁琐流程</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 租赁方案 -->
+    <section class="py-16 bg-pink-50" id="pricing">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">选择适合您的租赁时长</h2>
+                <p class="text-gray-600">芝麻信用650分以上免押金，日租低至20元</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 3天体验 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition border-2 border-primary">
+                    <div class="bg-primary text-white text-center py-2 text-sm font-medium">最受欢迎</div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">3天体验</h3>
+                        <p class="text-gray-600 text-sm mb-4">适合短期旅行、周末出游</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">¥60</span>
+                            <span class="text-gray-500">/3天</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>大疆 Pocket 3 主机</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>标准配件套装</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>免费使用教学</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>本地自提/配送</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>7x24小时客服</span>
+                            </li>
+                        </ul>
+                        <button onclick="openOrderModal(3, 60)" class="w-full bg-primary text-white py-3 rounded-lg font-medium hover:bg-primary/90 transition">
+                            立即预约
+                        </button>
+                    </div>
+                </div>
+                <!-- 7天畅游 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition">
+                    <div class="p-6 pt-8">
+                        <h3 class="text-xl font-semibold mb-2">7天畅游</h3>
+                        <p class="text-gray-600 text-sm mb-4">一周精彩记录，性价比之选</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">¥120</span>
+                            <span class="text-gray-500">/7天</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>大疆 Pocket 3 主机</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>标准配件套装</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>免费使用教学</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>本地自提/配送</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>7x24小时客服</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>优先配送</span>
+                            </li>
+                        </ul>
+                        <button onclick="openOrderModal(7, 120)" class="w-full bg-primary/10 text-primary py-3 rounded-lg font-medium hover:bg-primary/20 transition">
+                            立即预约
+                        </button>
+                    </div>
+                </div>
+                <!-- 10天深度 -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition">
+                    <div class="p-6 pt-8">
+                        <h3 class="text-xl font-semibold mb-2">10天深度</h3>
+                        <p class="text-gray-600 text-sm mb-4">深度创作无忧，长租更优惠</p>
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">¥150</span>
+                            <span class="text-gray-500">/10天</span>
+                        </div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>大疆 Pocket 3 主机</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>全能配件套装</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>免费使用教学</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>本地自提/配送</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>7x24小时客服</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>优先配送</span>
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <i class="fa fa-check text-primary"></i>
+                                <span>延期优惠</span>
+                            </li>
+                        </ul>
+                        <button onclick="openOrderModal(10, 150)" class="w-full bg-primary/10 text-primary py-3 rounded-lg font-medium hover:bg-primary/20 transition">
+                            立即预约
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-8 text-gray-500 text-sm">
+                所有方案均包含：设备保险 · 免费教学 · 技术支持 | 芝麻信用650分以上免押金
+            </div>
+        </div>
+    </section>
+
+    <!-- 租赁流程 -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">简单四步，轻松租赁</h2>
+                <p class="text-gray-600">流程简单透明，让您轻松享受创作乐趣</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl font-bold">1</div>
+                    <h3 class="text-lg font-semibold mb-2">选择方案</h3>
+                    <p class="text-gray-600 text-sm">挑选适合您的租赁时长，填写预约信息</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl font-bold">2</div>
+                    <h3 class="text-lg font-semibold mb-2">联系确认</h3>
+                    <p class="text-gray-600 text-sm">客服会在1小时内联系您，确认预约细节</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl font-bold">3</div>
+                    <h3 class="text-lg font-semibold mb-2">取货/配送</h3>
+                    <p class="text-gray-600 text-sm">本地自提或者我们配送到您的地址</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl font-bold">4</div>
+                    <h3 class="text-lg font-semibold mb-2">归还评价</h3>
+                    <p class="text-gray-600 text-sm">到期归还设备，您可以提交使用评价</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 评价板块（下单后可提交） -->
+    <section class="py-16 bg-pink-50" id="reviews">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">用户真实评价</h2>
+                <p class="text-gray-600">仅下单用户可提交真实评价</p>
+                <button id="addReviewBtn" onclick="openReviewModal()" class="mt-4 bg-primary text-white px-6 py-2 rounded-lg text-sm hover:bg-primary/90 transition hidden">
+                    提交我的评价
+                </button>
+            </div>
+            <div id="reviewsList" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 评价会动态加载在这里 -->
+                <div class="col-span-full text-center text-gray-500 py-12" id="emptyReviewTip">
+                    暂无用户评价，预约下单后即可提交您的使用体验~
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">您可能想了解的</h2>
+                <p class="text-gray-600">如有其他问题，欢迎随时联系客服</p>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        设备是全新的吗？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">我们的设备都是官方正品，成色较新，每台设备在出租前都会经过严格检测、清洁和消毒，确保您收到的设备状态良好。</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        芝麻信用多少分可以免押？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">芝麻信用分650分以上即可享受免押金租赁服务。如果您的芝麻分不足650分，需要支付设备押金，归还设备后押金会全额退还。</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        租期怎么计算？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">租期从您签收/自提设备的当日开始计算，归还日以您归还的时间为准。例如：1月1日取设备，租3天的话1月3日归还即可。</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        损坏怎么赔偿？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">正常使用磨损（如轻微划痕）无需赔偿。人为损坏（如摔坏、进水等）需按官方维修价格赔偿。建议您使用时小心爱护设备。</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        可以延期吗？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">可以延期，如需延期请至少提前1天联系客服，按日续费即可。延期费用按您原订单的日租金计算。</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-medium flex justify-between items-center" onclick="toggleFaq(this)">
+                        如何归还设备？
+                        <i class="fa fa-chevron-down text-gray-400 transition-transform"></i>
+                    </button>
+                    <div class="px-6 pb-4 hidden faq-content">
+                        <p class="text-gray-600">租期到期后，联系客服确认归还地址，您可以选择到店自还，或者我们上门取件，简单方便。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="py-16 bg-primary/90 text-white" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">联系我们</h2>
+                <p class="opacity-90">专业客服一对一服务，快速响应您的需求</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-wechat text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">微信号</h3>
+                    <p class="opacity-90">wwwjl20020521</p>
+                </div>
+                <div>
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-phone text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">客服电话</h3>
+                    <p class="opacity-90">18292605490</p>
+                </div>
+                <div>
+                    <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-clock-o text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">营业时间</h3>
+                    <p class="opacity-90">全天24小时服务</p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="opacity-80 text-sm">扫码添加微信，立即预约租赁</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 预约下单弹窗 -->
+    <div id="orderModal" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl w-full max-w-md">
+            <div class="p-6 border-b">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-xl font-semibold">预约租赁</h3>
+                    <button onclick="closeOrderModal()" class="text-gray-400 hover:text-gray-600">
+                        <i class="fa fa-times text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- 新的表单服务，用Formspree，QQ邮箱能正常收到 -->
+            <form id="orderForm" action="https://formspree.io/f/2974094228@qq.com" method="POST" class="p-6 space-y-4">
+                <input type="hidden" name="_subject" value="【疆影租赁工作室】新的租赁预约！">
+                <input type="hidden" id="orderDays" name="租赁天数">
+                <input type="hidden" id="orderPrice" name="价格">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">选择的租赁方案</label>
+                    <div id="orderPlanInfo" class="text-gray-900"></div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">您的姓名</label>
+                    <input type="text" name="姓名" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">联系电话</label>
+                    <input type="tel" name="联系电话" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">取货方式</label>
+                    <select name="取货方式" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                        <option value="self">到店自提</option>
+                        <option value="delivery">本地配送</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">备注（可选）</label>
+                    <textarea name="备注" rows="2" class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none" placeholder="有其他需求可以在这里说明"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-medium hover:bg-primary/90 transition">
+                    提交预约
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 评价弹窗 -->
+    <div id="reviewModal" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl w-full max-w-md">
+            <div class="p-6 border-b">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-xl font-semibold">提交使用评价</h3>
+                    <button onclick="closeReviewModal()" class="text-gray-400 hover:text-gray-600">
+                        <i class="fa fa-times text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <form id="reviewForm" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">您的姓名</label>
+                    <input type="text" name="reviewerName" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">评分</label>
+                    <div class="flex gap-2">
+                        <button type="button" class="star-btn text-2xl text-gray-300 hover:text-yellow-400" data-score="1">★</button>
+                        <button type="button" class="star-btn text-2xl text-gray-300 hover:text-yellow-400" data-score="2">★</button>
+                        <button type="button" class="star-btn text-2xl text-gray-300 hover:text-yellow-400" data-score="3">★</button>
+                        <button type="button" class="star-btn text-2xl text-gray-300 hover:text-yellow-400" data-score="4">★</button>
+                        <button type="button" class="star-btn text-2xl text-gray-300 hover:text-yellow-400" data-score="5">★</button>
+                    </div>
+                    <input type="hidden" id="reviewScore" name="score" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">评价内容</label>
+                    <textarea name="content" rows="4" required class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none" placeholder="分享一下您的使用体验吧~"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-medium hover:bg-primary/90 transition">
+                    提交评价
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // 初始化
+        let selectedScore = 0;
+        document.addEventListener('DOMContentLoaded', function() {
+            // 加载评价
+            loadReviews();
+            // 检查是否有下单记录，显示评价按钮
+            if(localStorage.getItem('hasOrdered') === 'true') {
+                document.getElementById('addReviewBtn').classList.remove('hidden');
+            }
+
+            // 预约表单提交
+            document.getElementById('orderForm').addEventListener('submit', function(e) {
+                // 表单会自动提交到Formspree，给你发邮件
+                // 同时本地也保存标记，让用户可以提交评价
+                const formData = new FormData(this);
+                // 保存预约信息（本地存储，标记用户已下单）
+                let orders = JSON.parse(localStorage.getItem('orders') || '[]');
+                orders.push({
+                    days: formData.get('租赁天数'),
+                    price: formData.get('价格'),
+                    name: formData.get('姓名'),
+                    phone: formData.get('联系电话'),
+                    pickupType: formData.get('取货方式'),
+                    remark: formData.get('备注'),
+                    time: new Date().toLocaleString()
+                });
+                localStorage.setItem('orders', JSON.stringify(orders));
+                // 标记已下单
+                localStorage.setItem('hasOrdered', 'true');
+                // 显示评价按钮
+                document.getElementById('addReviewBtn').classList.remove('hidden');
+                // 关闭弹窗
+                closeOrderModal();
+                alert('预约提交成功！我们的客服会尽快联系您确认细节~');
+            });
+
+            // 评价表单提交
+            document.getElementById('reviewForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const formData = new FormData(this);
+                const review = {
+                    name: formData.get('reviewerName'),
+                    score: formData.get('score'),
+                    content: formData.get('content'),
+                    time: new Date().toLocaleString()
+                };
+                let reviews = JSON.parse(localStorage.getItem('reviews') || '[]');
+                reviews.push(review);
+                localStorage.setItem('reviews', JSON.stringify(reviews));
+                // 关闭弹窗
+                closeReviewModal();
+                // 重新加载评价
+                loadReviews();
+                alert('评价提交成功！感谢您的反馈~');
+            });
+
+            // 星级评分
+            document.querySelectorAll('.star-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    selectedScore = parseInt(this.dataset.score);
+                    document.getElementById('reviewScore').value = selectedScore;
+                    // 更新星星样式
+                    document.querySelectorAll('.star-btn').forEach(sb => {
+                        if(parseInt(sb.dataset.score) <= selectedScore) {
+                            sb.classList.remove('text-gray-300');
+                            sb.classList.add('text-yellow-400');
+                        } else {
+                            sb.classList.remove('text-yellow-400');
+                            sb.classList.add('text-gray-300');
+                        }
+                    });
+                });
+            });
+        });
+
+        // 打开预约弹窗
+        function openOrderModal(days, price) {
+            document.getElementById('orderDays').value = days;
+            document.getElementById('orderPrice').value = price;
+            document.getElementById('orderPlanInfo').textContent = `${days}天租赁，价格¥${price}`;
+            document.getElementById('orderModal').classList.remove('hidden');
+            // 禁止背景滚动
+            document.body.style.overflow = 'hidden';
+        }
+
+        // 关闭预约弹窗
+        function closeOrderModal() {
+            document.getElementById('orderModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            // 重置表单
+            document.getElementById('orderForm').reset();
+        }
+
+        // 打开评价弹窗
+        function openReviewModal() {
+            document.getElementById('reviewModal').classList.remove('hidden');
+            document.body.style.overflow = '';
+            // 重置评分
+            selectedScore = 0;
+            document.getElementById('reviewScore').value = '';
+            document.querySelectorAll('.star-btn').forEach(sb => {
+                sb.classList.remove('text-yellow-400');
+                sb.classList.add('text-gray-300');
+            });
+        }
+
+        // 关闭评价弹窗
+        function closeReviewModal() {
+            document.getElementById('reviewModal').classList.add('hidden');
+            document.body.style.overflow = '';
+            // 重置表单
+            document.getElementById('reviewForm').reset();
+        }
+
+        // 加载评价
+        function loadReviews() {
+            const reviews = JSON.parse(localStorage.getItem('reviews') || '[]');
+            const reviewsList = document.getElementById('reviewsList');
+            const emptyTip = document.getElementById('emptyReviewTip');
+            if(reviews.length === 0) {
+                emptyTip.classList.remove('hidden');
+                return;
+            }
+            emptyTip.classList.add('hidden');
+            // 清空列表
+            reviewsList.innerHTML = '';
+            // 渲染评价
+            reviews.forEach(review => {
+                const reviewEl = document.createElement('div');
+                reviewEl.className = 'bg-white p-6 rounded-xl shadow-sm';
+                let stars = '';
+                for(let i=0; i<5; i++) {
+                    if(i < review.score) {
+                        stars += '<span class="text-yellow-400">★</span>';
+                    } else {
+                        stars += '<span class="text-gray-300">★</span>';
+                    }
+                }
+                reviewEl.innerHTML = `
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary font-medium">
+                            ${review.name.charAt(0)}
+                        </div>
+                        <div>
+                            <div class="font-medium">${review.name}</div>
+                            <div class="text-xs text-gray-500">${review.time}</div>
+                        </div>
+                    </div>
+                    <div class="mb-2">${stars}</div>
+                    <p class="text-gray-600 text-sm">${review.content}</p>
+                `;
+                reviewsList.appendChild(reviewEl);
+            });
+        }
+
+        // FAQ折叠
+        function toggleFaq(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // 点击弹窗外部关闭
+        window.addEventListener('click', function(e) {
+            if(e.target.id === 'orderModal') {
+                closeOrderModal();
+            }
+            if(e.target.id === 'reviewModal') {
+                closeReviewModal();
+            }
+        });
+    </script>
+</body>
+</html>
